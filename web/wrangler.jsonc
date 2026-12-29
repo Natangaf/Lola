@@ -1,0 +1,11 @@
+{
+  "name": "nata-e-lola",
+  "main": "nuvem/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // todo pedido passa pelo worker: e ele que tranca as fotos
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": true },
+  "durable_objects": { "bindings": [{ "name": "PORTEIRO", "class_name": "Porteiro" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Porteiro"] }]
+}

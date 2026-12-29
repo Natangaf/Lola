@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-label="Fabíola, de cabelo cacheado, e Natã dançando dentro de um coração">
+  <style>
+    .voa { animation: voar 4.5s ease-in-out infinite; }
+    .voa2 { animation-delay: -1.5s; }
+    .voa3 { animation-delay: -3s; }
+    @keyframes voar { 50% { transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) { .voa { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="c"><path d="M300 500C120 370 30 290 30 180C30 100 92 40 170 40C228 40 278 72 300 120C322 72 372 40 430 40C508 40 570 100 570 180C570 290 480 370 300 500Z"/></clipPath>
+    <linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDB8E2"/><stop offset="1" stop-color="#AC8DCB"/></linearGradient>
+  </defs>
+
+  <path class="voa voa3" fill="#EADFF3" d="M500 190C440 148 410 118 410 82C410 56 430 36 456 36C475 36 492 47 500 64C508 47 525 36 544 36C570 36 590 56 590 82C590 118 560 148 500 190Z"/>
+  <path fill="url(#h)" d="M300 500C120 370 30 290 30 180C30 100 92 40 170 40C228 40 278 72 300 120C322 72 372 40 430 40C508 40 570 100 570 180C570 290 480 370 300 500Z"/>
+  <g clip-path="url(#c)" fill="none" stroke="#8A2B8C" stroke-width="3" opacity=".2">
+    <path d="M0 210L130 150L250 230L380 160L500 240L620 170M0 330L130 290L250 370L380 300L500 380L620 310"/>
+    <path d="M130 150L130 290L250 230L250 370L380 300L380 160L500 240L500 380M130 150L170 30L250 230M380 160L430 30L500 240M250 370L300 510L380 300M30 180L130 290M500 240L600 140"/>
+  </g>
+
+  <ellipse cx="306" cy="432" rx="176" ry="15" fill="#5B1F5C" opacity=".45"/>
+
+  <!-- noivo: smoking berinjela trespassado, lapela preta e borboleta -->
+  <path fill="#34152c" d="M366 288L399 288L394 420L376 420Z M398 288L430 288L444 418L426 421Z"/>
+  <path fill="#121012" d="M372 418h24c2 6-1 11-6 11h-30c-2-6 4-11 12-11zM424 418h22c9 2 17 6 16 11h-36z"/>
+  <path fill="none" stroke="#3D1934" stroke-width="21" stroke-linecap="round" d="M426 190Q452 234 442 284"/>
+  <circle cx="442" cy="295" r="10" fill="#e0a886"/>
+  <path fill="#3D1934" d="M360 180C372 166 420 165 436 181L430 300L364 300Z"/>
+  <rect x="389" y="152" width="18" height="24" rx="6" fill="#d39a78"/>
+  <path fill="#F7F6F2" d="M382 171L397 222L412 170L398 178Z"/>
+  <path fill="#121012" d="M382 171L397 224L383 218L371 184ZM412 170L397 224L411 218L424 183Z"/>
+  <path fill="#121012" d="M398 179l-12-7v13zM398 179l12-7v13z"/>
+  <circle cx="398" cy="179" r="3.5" fill="#2c272c"/>
+  <path fill="#F7F6F2" d="M411 203l11-6 3 9z"/>
+  <path fill="none" stroke="#22101f" stroke-width="2.5" d="M397 224L399 298"/>
+  <g fill="#121012"><circle cx="387" cy="246" r="4"/><circle cx="410" cy="246" r="4"/><circle cx="387" cy="268" r="4"/><circle cx="410" cy="268" r="4"/></g>
+  <ellipse cx="396" cy="134" rx="28" ry="31" fill="#e6b08f"/>
+  <path fill="#8a4a2a" d="M368 136C369 170 386 180 401 176C418 171 426 156 425 136C420 150 412 155 404 152C399 146 388 146 383 153C375 152 370 146 368 136Z"/>
+  <path fill="#ffffff" d="M386 156Q394 162 403 156Q395 159 386 156Z"/>
+  <path fill="#5f331c" d="M366 134C358 100 386 88 404 98C424 90 440 116 428 146C424 128 420 119 410 116C396 124 376 120 370 136Z"/>
+  <g fill="none" stroke="#2a1e18" stroke-width="2.4"><rect x="374" y="126" width="18" height="14" rx="6"/><rect x="398" y="126" width="18" height="14" rx="6"/><path d="M392 131h6M416 131l8-2"/></g>
+  <path fill="none" stroke="#3D1934" stroke-width="22" stroke-linecap="round" d="M372 192Q336 180 312 118"/>
+  <path fill="none" stroke="#F7F6F2" stroke-width="15" stroke-linecap="round" d="M313 121L309 112"/>
+
+  <!-- noiva: cabelo cacheado, atras -->
+  <g fill="#3a2317">
+    <circle cx="214" cy="128" r="19"/><circle cx="232" cy="113" r="18"/><circle cx="251" cy="114" r="18"/><circle cx="265" cy="130" r="17"/>
+    <circle cx="204" cy="148" r="18"/><circle cx="272" cy="149" r="16"/><circle cx="201" cy="171" r="18"/><circle cx="273" cy="171" r="16"/>
+    <circle cx="208" cy="193" r="19"/><circle cx="268" cy="192" r="14"/><circle cx="221" cy="207" r="14"/><circle cx="257" cy="204" r="12"/>
+    <circle cx="192" cy="189" r="13"/><circle cx="196" cy="211" r="12"/><circle cx="212" cy="221" r="11"/><circle cx="262" cy="214" r="9"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="4">
+    <path stroke="#8a5a2e" d="M199 143q-12 7-3 15q9 5 11-4M197 169q-13 6-5 16q9 7 13-3M205 196q-12 6-3 16q9 6 12-3M188 190q-8 8 1 13M216 217q-10 4-4 10q8 3 9-4M269 176q11 6 3 15q-8 5-10-3M259 207q10 5 2 12"/>
+    <path stroke="#c08f4e" d="M209 132q-11 3-8 13M194 178q-8 9 3 14M210 184q10 7 0 15M199 206q-7 9 4 12M214 204q9 8-2 13M276 152q9 8-1 14M268 196q8 9-3 13M248 104q12 0 12 11"/>
+  </g>
+
+  <path fill="#c68b66" d="M228 170h17v26h-17z"/>
+  <path fill="none" stroke="#c68b66" stroke-width="12" stroke-linecap="round" d="M217 198Q188 232 168 272"/>
+
+  <!-- vestido champanhe -->
+  <path fill="#EAD7C0" d="M220 244C200 300 132 344 92 398C128 420 162 390 194 414C222 436 248 404 278 420C304 434 326 408 346 396C308 366 276 300 254 244Z"/>
+  <path fill="none" stroke="#d2b794" stroke-width="3" stroke-linecap="round" d="M228 256C214 310 180 356 194 408M240 258C244 320 266 360 278 414M250 254C266 312 304 362 338 394"/>
+  <path fill="#EAD7C0" d="M213 192C224 182 254 182 263 193L254 248L220 248Z"/>
+  <path fill="#C6A46A" d="M219 240h36v9h-36z"/>
+
+  <!-- rosto -->
+  <ellipse cx="238" cy="148" rx="25" ry="28" fill="#cd936d"/>
+  <path fill="none" stroke="#3a2317" stroke-width="2.4" stroke-linecap="round" d="M236 139q6-3 11 0M255 139q5-3 9 1"/>
+  <path fill="none" stroke="#2a1a14" stroke-width="2.6" stroke-linecap="round" d="M237 148q5-5 10 0M255 148q4-4 8-1"/>
+  <path fill="#ffffff" stroke="#a8393f" stroke-width="2.4" stroke-linejoin="round" d="M242 162q9 3 18-1q-6 11-18 1z"/>
+  <g fill="#d8766a" opacity=".45"><circle cx="232" cy="159" r="5"/><circle cx="262" cy="156" r="3.5"/></g>
+
+  <!-- cachos da frente -->
+  <g fill="#4a2c1b">
+    <circle cx="216" cy="131" r="11"/><circle cx="225" cy="120" r="12"/><circle cx="238" cy="115" r="11"/><circle cx="251" cy="118" r="11"/><circle cx="261" cy="128" r="10"/>
+    <circle cx="267" cy="140" r="8"/><circle cx="212" cy="146" r="10"/><circle cx="211" cy="162" r="9"/><circle cx="213" cy="178" r="10"/><circle cx="270" cy="157" r="8"/><circle cx="269" cy="175" r="8"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="3.5">
+    <path stroke="#c08f4e" d="M222 111q-10 4-6 13q7 5 11-2M243 108q11 1 10 11M209 140q-8 7 0 13M208 171q-7 8 3 12M267 135q8 5 2 12M268 167q9 6 0 13"/>
+    <path stroke="#8a5a2e" d="M232 120q9-6 14 2M255 124q9 3 8 12M214 155q9 4 3 12M215 128q-7 6-1 12"/>
+  </g>
+
+  <!-- flores no cabelo -->
+  <g fill="#F6F1E7"><circle cx="210" cy="124" r="6.5"/><circle cx="219" cy="116" r="6.5"/><circle cx="208" cy="113" r="5.5"/></g>
+  <circle cx="213" cy="118" r="3.5" fill="#8A2B8C"/>
+
+  <path fill="none" stroke="#cd936d" stroke-width="12" stroke-linecap="round" d="M256 198Q290 172 304 108"/>
+  <circle cx="307" cy="107" r="11" fill="#e0a886"/>
+  <path fill="#C6A46A" stroke="#F6F1E7" stroke-width="2" d="M212 414h24c4 8-2 13-10 12l-18-4zM262 418h22c8 4 8 11-2 11h-20z"/>
+
+  <!-- buque roxo -->
+  <g fill="#8fa35a"><path d="M150 290q-26 2-34 22q26 4 34-22zM184 290q24 6 28 28q-24 0-28-28zM164 298q-4 28 8 40q12-18-8-40z"/></g>
+  <g fill="#8A2B8C"><circle cx="154" cy="272" r="13"/><circle cx="178" cy="281" r="12"/></g>
+  <g fill="#BFA6D6"><circle cx="174" cy="261" r="10"/><circle cx="157" cy="291" r="10"/></g>
+  <g fill="#A8559E"><circle cx="141" cy="285" r="8"/><circle cx="190" cy="267" r="8"/></g>
+  <g fill="#F6F1E7"><circle cx="165" cy="278" r="6"/><circle cx="160" cy="258" r="5"/><circle cx="188" cy="293" r="5"/></g>
+
+  <g class="voa" fill="#A8559E">
+    <path d="M462 112C448 102 442 96 442 88C442 82 447 78 453 78C457 78 461 81 462 85C463 81 467 78 471 78C477 78 482 82 482 88C482 96 476 102 462 112Z"/>
+  </g>
+  <g class="voa voa2" fill="#C6A46A">
+    <path d="M556 156C548 150 544 146 544 141C544 137 547 135 551 135C554 135 556 137 556 139C556 137 558 135 561 135C565 135 568 137 568 141C568 146 564 150 556 156Z"/>
+    <path d="M322 70C312 63 308 58 308 53C308 49 311 46 316 46C319 46 321 48 322 51C323 48 325 46 328 46C333 46 336 49 336 53C336 58 332 63 322 70Z"/>
+  </g>
+</svg>
