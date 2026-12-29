@@ -1,0 +1,34 @@
+{
+  "name": "lola-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "publicar": "npm run build && node --env-file=.env.local nuvem/preparar.mjs && wrangler deploy"
+  },
+  "dependencies": {
+    "@sudesteonline/ui-web": "0.3.100-beta.5",
+    "animejs": "4.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "5.3.4",
+    "styled-components": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/react-router-dom": "^5.3.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.0",
+    "vite": "^6.4.0",
+    "wrangler": "^4.177.0"
+  }
+}

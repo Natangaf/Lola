@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env.local
+# o repositorio e publico: foto do casal nunca entra
+public/fotos/
+.wrangler/
+.dev.vars

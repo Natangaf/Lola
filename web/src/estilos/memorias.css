@@ -1,0 +1,88 @@
+.memoria { overflow: clip; }
+.memoria .script { font-size: clamp(48px, 7vw, 84px); }
+.voltar { align-self: flex-start; color: var(--roxo); font-weight: 600; text-decoration: none; }
+.recado { min-height: 1.4em; color: var(--suave); font-size: 14px; }
+
+/* camera polaroid: os estilos da pagina antiga, presos a .assembleia */
+.assembleia { position: relative; isolation: isolate; display: flex; align-items: center; justify-content: center; min-height: 100vh; overflow: hidden; background: #ceaaa4; font-family: 'Brush Script MT', 'Dancing Script', cursive; text-align: center; }
+.assembleia *:not(button), .assembleia *::before, .assembleia *::after { box-sizing: content-box; }
+.assembleia .voltar { position: absolute; top: 20px; left: 20px; z-index: 2; font-family: var(--texto); color: var(--ameixa); }
+.assembleia .text { position: absolute; transform: translate(-50%, -50%); left: 49%; top: 100px; display: flex; flex-direction: column; align-items: center; white-space: nowrap; }
+.assembleia h2 { font-family: inherit; font-weight: bold; font-size: 1.5em; }
+.assembleia .text svg { margin-top: 30px; width: 32px; height: 32px; fill: #f00; animation: bater 1s infinite; }
+.assembleia .polaroid-camera { position: relative; top: -50px; text-align: left; }
+.assembleia .polaroid-camera:before, .assembleia .polaroid-camera:after { content: ""; position: absolute; transform: translate(-50%, -50%); left: 0; top: 50%; background-color: #faedcd; width: 300px; }
+.assembleia .polaroid-camera:before { border-radius: 30px 30px 0 0; box-shadow: inset 0 45px #fefae0; height: 150px; }
+.assembleia .polaroid-camera:after { height: 40px; top: -10px; }
+.assembleia button { position: absolute; width: 50px; height: 20px; padding: 0; transition: .2s; border-radius: 10px 10px 0 0; background-color: #003049; border: none; top: -95px; left: 50px; transform-origin: bottom; cursor: pointer; z-index: 125; }
+.assembleia button:active { transform: scaleY(.5); }
+.assembleia .lens { position: absolute; border-radius: 50%; border: 5px solid #333; background-color: white; width: 115px; height: 115px; z-index: 1; transform: translate(-50%, -50%); top: 50%; left: 0; }
+.assembleia .lens:before, .assembleia .lens:after { content: ""; position: absolute; border-radius: 50%; transform: translate(-50%, -50%); top: 50%; left: 50%; }
+.assembleia .lens:before { border: 10px solid #333; width: 90px; height: 90px; background-color: #006494; }
+.assembleia .lens:after { border: 10px solid #0582ca; width: 40px; height: 40px; background-color: #003554; }
+.assembleia .reflection, .assembleia .reflection:before, .assembleia .reflection:after { position: absolute; border-radius: 50%; }
+.assembleia .reflection { background-color: rgba(255, 255, 255, .8); width: 15px; height: 15px; top: 50px; left: 60px; z-index: 2; }
+.assembleia .reflection:before { content: ""; width: 115px; height: 115px; background-color: rgba(255, 255, 255, .1); top: -50px; left: -60px; }
+.assembleia .reflection:after { content: ""; width: 20px; height: 20px; background-color: rgba(255, 255, 255, .4); top: 35px; left: -30px; box-shadow: 40px -73px rgba(255, 255, 255, .4); }
+.assembleia .flash { position: absolute; width: 40px; height: 40px; background-color: #333; border-radius: 5px; z-index: 4; left: 85px; top: -40px; }
+.assembleia .flash:before, .assembleia .flash:after { content: ""; position: absolute; border-radius: 50%; transform: translate(-50%, -50%); top: 50%; left: 50%; }
+.assembleia .flash:before { border: 5px solid #006494; width: 20px; height: 20px; background-color: #0582ca; }
+.assembleia .flash:after { background-color: #003554; width: 8px; height: 8px; box-shadow: 8px -5px rgba(255, 255, 255, .3); }
+.assembleia .stripes { position: absolute; width: 14.5px; height: 20px; background-color: #e02846; top: 55px; box-shadow: -14.5px 0 #568760; }
+.assembleia .stripes:before, .assembleia .stripes:after { content: ""; position: absolute; border-radius: 50%; }
+.assembleia .stripes:before { width: 30px; height: 30px; background-color: #333; left: 50px; top: -20px; }
+.assembleia .stripes:after { border: 5px solid #ba181b; background-color: #a4161a; left: -130px; top: -40px; width: 30px; height: 30px; }
+.assembleia .bottom { position: absolute; perspective: 250px; z-index: 10; }
+.assembleia .bottom:before, .assembleia .bottom:after { content: ""; position: absolute; height: 30px; transform: rotateX(45deg); top: 73px; }
+.assembleia .bottom:before { background-color: #e0d0a6; width: 314px; left: -157px; }
+.assembleia .bottom:after { width: 15px; background-color: #a71e34; box-shadow: -15px 0 #3a5a40; }
+.assembleia .bottom-front { position: absolute; background-color: #ebd9ae; width: 328px; height: 15px; top: 102px; left: -164px; }
+.assembleia .bottom-front:before { content: ""; position: absolute; width: 15.5px; height: 15px; left: 164px; background-color: #e02846; box-shadow: -15.5px 0 #568760; }
+.assembleia .bottom-front:after { content: ""; position: absolute; width: 328px; height: 50px; border-radius: 0 0 20px 20px; background-color: #540b0e; top: 15px; }
+.assembleia .slot { position: absolute; background-color: #220901; width: 270px; transform: translate(-50%, -50%); border-radius: 10px 10px 0 0; height: 15px; z-index: 11; top: 159px; }
+.assembleia .shadow { position: absolute; width: 400px; height: 70px; background-color: rgba(0, 0, 0, .3); border-radius: 50%; top: 120px; left: -200px; z-index: -4; }
+.assembleia .photo { z-index: -1; transform: translate(-50%, -50%); top: 50px; position: absolute; border-style: solid; border-color: white; width: 170px; height: 160px; border-width: 10px 10px 35px; background: url("../assets/assembleia.jpg") center / cover; overflow: hidden; }
+.assembleia .eject-photo { animation: ejetar .6s ease .8s forwards; }
+.assembleia .fade-in-text { animation: surgirDevagar 5s .5s backwards; }
+@keyframes ejetar { from { transform: translateY(0); left: -95px; } to { transform: translateY(115px); left: -95px; } }
+@keyframes surgirDevagar { from { opacity: 0; } }
+@keyframes bater { 15% { transform: scale(1.25); } 30% { transform: scale(1); } }
+
+/* envelope */
+.envelope { position: relative; width: 300px; height: 200px; margin-top: 90px; padding: 0; border: 0; background: var(--roxo); border-radius: 0 0 14px 14px; cursor: pointer; font: inherit; animation: flutuar 3.4s ease-in-out infinite; }
+.envelope::before { content: ""; position: absolute; top: -86px; left: 0; width: 100%; height: 88px; background: var(--roxo); clip-path: polygon(0 100%, 50% 0, 100% 100%); }
+.envelope__cartao { position: absolute; left: 15px; top: 8px; width: 270px; height: 176px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: var(--cartao); border: 3px dotted var(--roxo); border-radius: 8px; color: var(--roxo); font-family: var(--titulo); font-size: 30px; line-height: 1.1; transition: transform .8s var(--sai-suave); }
+.envelope__cartao svg { width: 30px; height: 30px; fill: var(--acao); }
+.envelope__cartao small { font-size: 22px; }
+.envelope:hover .envelope__cartao, .envelope:focus-visible .envelope__cartao, .envelope[aria-pressed="true"] .envelope__cartao { transform: translateY(-120px); }
+.envelope__frente { position: absolute; inset: 0; background: var(--lavanda); clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%); border-radius: 0 0 14px 14px; }
+@keyframes flutuar { 50% { transform: translateY(-14px); } }
+
+/* coracao partido */
+.partido { position: relative; width: 280px; height: 280px; padding: 0; border: 0; background: none; cursor: pointer; }
+.partido__metade { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--roxo); transition: transform 1.4s var(--sai-suave); }
+.partido__metade--esquerda { clip-path: polygon(0 0, 50% 0, 44% 30%, 56% 52%, 46% 72%, 50% 100%, 0 100%); }
+.partido__metade--direita { clip-path: polygon(100% 0, 50% 0, 44% 30%, 56% 52%, 46% 72%, 50% 100%, 100% 100%); }
+.partido__recado { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; font-family: var(--titulo); font-size: 40px; color: var(--roxo); opacity: 0; transform: scale(.7); transition: opacity .6s .35s, transform .6s .35s var(--sai-suave); }
+.partido__metade { transition: transform 1.2s var(--sai-suave), opacity 1.2s; }
+.partido:hover .partido__recado, .partido[aria-pressed="true"] .partido__recado { opacity: 1; transform: none; }
+.partido:hover .partido__metade, .partido[aria-pressed="true"] .partido__metade { opacity: .16; }
+.partido:hover .partido__metade--esquerda, .partido[aria-pressed="true"] .partido__metade--esquerda { transform: translate(-30%, 8%) rotate(-18deg); }
+.partido:hover .partido__metade--direita, .partido[aria-pressed="true"] .partido__metade--direita { transform: translate(30%, 8%) rotate(18deg); }
+
+/* voce me ama */
+.pergunta { font-family: var(--serifa); font-size: 24px; color: var(--roxo); }
+.gif { width: min(100%, 320px); border-radius: 20px; }
+.respostas { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.fujao { min-height: 52px; padding: 0 28px; border-radius: 30px; border: 2px solid var(--roxo); background: var(--cartao); color: var(--roxo); font-family: var(--texto); font-weight: 700; cursor: pointer; transition: transform .25s; position: relative; z-index: 4; }
+
+/* flores */
+.tela.noite { justify-content: center; min-height: 100vh; background: #14061a; color: var(--base); }
+.noite .voltar { position: absolute; top: 24px; left: 24px; color: var(--lavanda); }
+.noite__saudacao { font-family: var(--titulo); font-size: clamp(84px, 22vw, 150px); line-height: 1.1; }
+.noite__saudacao span { animation: brilho 2.5s ease-in-out infinite; }
+.noite__frase { font-size: 22px; }
+.noite__botao { min-height: 52px; padding: 0 30px; border: 0; border-radius: 30px; background: var(--acao); color: var(--ameixa); font: 700 16px var(--texto); cursor: pointer; }
+.jardim__voltar { position: fixed; top: 20px; left: 20px; z-index: 120; color: var(--lavanda); font-weight: 600; text-decoration: none; }
+@keyframes brilho { 0%, 100% { color: #fff; text-shadow: 0 0 12px var(--lavanda), 0 0 50px #a8559e, 0 0 100px #a8559e; } 10%, 90% { color: var(--roxo); text-shadow: none; } }
+.jardim .titulo { top: 64px; left: 16px; right: 16px; margin: 0; font-size: clamp(18px, 4.6vw, 30px); letter-spacing: 3px; }
